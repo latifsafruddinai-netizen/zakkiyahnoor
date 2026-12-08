@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zakiyah Noor — Entrepreneur & Guru | Harmoni Tradisi Jawa & Modern</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cinzel, Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        java: {
+                            lightBg: '#FAF6F0',
+                            lightCard: '#FFFDF9',
+                            sogan: '#2C1E16',
+                            soganMuted: '#5D483C',
+                            goldLight: '#B8860B',
+                            darkBg: '#14110F',
+                            darkCard: '#1F1A17',
+                            creamText: '#F3ECE1',
+                            creamMuted: '#B8ADA1',
+                            goldDark: '#E5B84B',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'fade-in': 'fadeIn 0.7s ease-out forwards',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(16px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Pola Batik Kawung Halus menggunakan Data URI SVG */
+        .bg-batik-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23B8860B' stroke-width='0.75' stroke-opacity='0.11'%3E%3Cpath d='M30 0c8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15C15 6.716 21.716 0 30 0zm0 30c8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15 0-8.284 6.716-15 15-15z'/%3E%3Cpath d='M0 30c0-8.284 6.716-15 15-15 8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15zm30 0c0-8.284 6.716-15 15-15 8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15z'/%3E%3Ccircle cx='30' cy='30' r='2.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .dark .bg-batik-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23E5B84B' stroke-width='0.75' stroke-opacity='0.09'%3E%3Cpath d='M30 0c8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15C15 6.716 21.716 0 30 0zm0 30c8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15 0-8.284 6.716-15 15-15z'/%3E%3Cpath d='M0 30c0-8.284 6.716-15 15-15 8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15zm30 0c0-8.284 6.716-15 15-15 8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15z'/%3E%3Ccircle cx='30' cy='30' r='2.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Bingkai Lengkung Klasik Jawa (Gebyok / Gunungan Arch) */
+        .javanese-arch {
+            border-radius: 180px 180px 24px 24px;
+        }
+
+        /* Glassmorphism lembut */
+        .glass-panel {
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B8860B;
+            border-radius: 9999px;
+        }
+        .dark ::-webkit-scrollbar-thumb {
+            background: #E5B84B;
+        }
+    </style>
+</head>
+<body class="bg-java-lightBg text-java-sogan dark:bg-java-darkBg dark:text-java-creamText font-sans antialiased transition-colors duration-500 bg-batik-pattern selection:bg-java-goldLight selection:text-white dark:selection:bg-java-goldDark dark:selection:text-java-darkBg">
+
+    <!-- Navbar Melayang -->
+    <header class="fixed top-4 inset-x-0 z-40 px-4 sm:px-6 lg:px-8">
+        <nav class="max-w-6xl mx-auto glass-panel bg-java-lightCard/85 dark:bg-java-darkCard/85 border border-java-goldLight/25 dark:border-java-goldDark/25 rounded-full px-4 sm:px-6 py-3 shadow-lg shadow-java-sogan/5 dark:shadow-black/40 flex items-center justify-between transition-all duration-300">
+            
+            <!-- Logo Berornamen Gunungan Jawa -->
+            <a href="#beranda" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-br from-java-goldLight to-amber-700 dark:from-java-goldDark dark:to-amber-600 flex items-center justify-center text-white dark:text-java-darkBg shadow-md group-hover:scale-105 transition-transform">
+                    <!-- Ornamen Gunungan Wayang Minimalis -->
+                    <svg class="w-6 h-6" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 3C14 10 8 17 8 25C8 29 12.5 32 18 32C23.5 32 28 29 28 25C28 17 22 10 18 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        <path d="M18 9V29M13 18C15 16 21 16 23 18M11 23C14 21 22 21 25 23" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-cinzel font-bold text-base sm:text-lg tracking-wider block leading-none text-java-sogan dark:text-java-creamText">Zakiyah Noor</span>
+                    <span class="text-[10px] tracking-[0.2em] uppercase text-java-goldLight dark:text-java-goldDark font-medium" data-i18n="nav_subtitle">Entrepreneur & Guru</span>
+                </div>
+            </a>
+
+            <!-- Menu Navigasi Desktop -->
+            <div class="hidden md:flex items-center gap-7 text-sm font-medium">
+                <a href="#beranda" class="hover:text-java-goldLight dark:hover:text-java-goldDark transition-colors" data-i18n="nav_home">Beranda</a>
+                <a href="#tentang" class="hover:text-java-goldLight dark:hover:text-java-goldDark transition-colors" data-i18n="nav_about">Filosofi & Profil</a>
+                <a href="#kiprah" class="hover:text-java-goldLight dark:hover:text-java-goldDark transition-colors" data-i18n="nav_achievements">Kiprah & Prestasi</a>
+                <a href="#galeri" class="hover:text-java-goldLight dark:hover:text-java-goldDark transition-colors" data-i18n="nav_gallery">Galeri Momen</a>
+                <a href="#kontak" class="hover:text-java-goldLight dark:hover:text-java-goldDark transition-colors" data-i18n="nav_contact">Silaturahmi</a>
+            </div>
+
+            <!-- Kontrol Bahasa, Tema & Menu Mobile -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <!-- Tombol Switch Bahasa (ID / EN) -->
+                <button id="langToggle" onclick="toggleLanguage()" class="px-3 py-1.5 rounded-full text-xs font-semibold border border-java-goldLight/40 dark:border-java-goldDark/40 bg-java-lightBg/80 dark:bg-java-darkBg/80 hover:bg-java-goldLight hover:text-white dark:hover:bg-java-goldDark dark:hover:text-java-darkBg transition-all flex items-center gap-1.5 cursor-pointer" title="Ganti Bahasa / Switch Language">
+                    <i data-lucide="globe" class="w-3.5 h-3.5"></i>
+                    <span id="langLabel">ID</span>
+                </button>
+
+                <!-- Tombol Switch Tema (Gelap / Terang) -->
+                <button id="themeToggle" onclick="toggleTheme()" class="p-2 rounded-full border border-java-goldLight/40 dark:border-java-goldDark/40 bg-java-lightBg/80 dark:bg-java-darkBg/80 hover:bg-java-goldLight hover:text-white dark:hover:bg-java-goldDark dark:hover:text-java-darkBg transition-all cursor-pointer" aria-label="Toggle Theme">
+                    <i id="themeIconSun" data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+                    <i id="themeIconMoon" data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
+                </button>
+
+                <!-- Tombol Hamburger Mobile -->
+                <button id="mobileMenuBtn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-full border border-java-goldLight/30 dark:border-java-goldDark/30 hover:bg-java-goldLight/10 transition-colors">
+                    <i data-lucide="menu" class="w-4 h-4"></i>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobileMenu" class="hidden md:hidden max-w-6xl mx-auto mt-2 glass-panel bg-java-lightCard/95 dark:bg-java-darkCard/95 border border-java-goldLight/25 dark:border-java-goldDark/25 rounded-3xl p-5 shadow-xl">
+            <div class="flex flex-col space-y-3 text-sm font-medium">
+                <a href="#beranda" onclick="toggleMobileMenu()" class="py-2 px-3 rounded-xl hover:bg-java-goldLight/10 dark:hover:bg-java-goldDark/10 transition-colors" data-i18n="nav_home">Beranda</a>
+                <a href="#tentang" onclick="toggleMobileMenu()" class="py-2 px-3 rounded-xl hover:bg-java-goldLight/10 dark:hover:bg-java-goldDark/10 transition-colors" data-i18n="nav_about">Filosofi & Profil</a>
+                <a href="#kiprah" onclick="toggleMobileMenu()" class="py-2 px-3 rounded-xl hover:bg-java-goldLight/10 dark:hover:bg-java-goldDark/10 transition-colors" data-i18n="nav_achievements">Kiprah & Prestasi</a>
+                <a href="#galeri" onclick="toggleMobileMenu()" class="py-2 px-3 rounded-xl hover:bg-java-goldLight/10 dark:hover:bg-java-goldDark/10 transition-colors" data-i18n="nav_gallery">Galeri Momen</a>
+                <a href="#kontak" onclick="toggleMobileMenu()" class="py-2 px-3 rounded-xl hover:bg-java-goldLight/10 dark:hover:bg-java-goldDark/10 transition-colors" data-i18n="nav_contact">Silaturahmi</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="beranda" class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <!-- Ornamen Gunungan Latar Samar -->
+        <div class="absolute top-20 right-[-8%] w-96 h-96 opacity-[0.06] dark:opacity-[0.08] pointer-events-none select-none">
+            <svg viewBox="0 0 200 260" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full text-java-goldLight dark:text-java-goldDark">
+                <path d="M100 10C65 65 25 120 25 185C25 220 58 245 100 245C142 245 175 220 175 185C175 120 135 65 100 10Z" stroke="currentColor" stroke-width="3"/>
+                <path d="M100 35C73 80 42 126 42 180C42 208 68 228 100 228C132 228 158 208 158 180C158 126 127 80 100 35Z" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="100" y1="20" x2="100" y2="245" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </div>
+
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+            <!-- Kolom Teks Hero -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left animate-fade-in">
+                <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-java-goldLight/10 dark:bg-java-goldDark/15 border border-java-goldLight/30 dark:border-java-goldDark/30 text-java-goldLight dark:text-java-goldDark text-xs sm:text-sm font-medium">
+                    <span class="w-2 h-2 rounded-full bg-java-goldLight dark:bg-java-goldDark animate-pulse"></span>
+                    <span class="font-playfair italic tracking-wide" data-i18n="hero_greeting">Sugeng Rawuh • Entrepreneur & Guru</span>
+                </div>
+
+                <h1 class="font-playfair text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight text-java-sogan dark:text-java-creamText">
+                    <span data-i18n="hero_title_prefix">Menjaga</span>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-java-goldLight via-amber-600 to-amber-800 dark:from-java-goldDark dark:via-amber-300 dark:to-amber-500" data-i18n="hero_title_highlight">Adiluhung Tradisi</span>,
+                    <span data-i18n="hero_title_suffix">Menginspirasi Masa Kini.</span>
+                </h1>
+
+                <p class="text-base sm:text-lg text-java-soganMuted dark:text-java-creamMuted leading-relaxed max-w-2xl mx-auto lg:mx-0" data-i18n="hero_desc">
+                    Selamat datang di ruang digital pribadi <strong>Zakiyah Noor</strong> — seorang <strong>Entrepreneur & Guru</strong> yang memadukan pengabdian di dunia pendidikan, jiwa kewirausahaan yang mandiri, olah vokal berprestasi, serta keluhuran budaya Jawa dalam semangat modernitas.
+                </p>
+
+                <!-- Tombol Aksi Hero -->
+                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                    <a href="https://web.facebook.com/bunda.adinda.946?locale=id_ID" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-full bg-gradient-to-r from-java-goldLight to-amber-700 dark:from-java-goldDark dark:to-amber-500 text-white dark:text-java-darkBg font-semibold text-sm shadow-lg shadow-java-goldLight/25 dark:shadow-java-goldDark/20 hover:scale-[1.03] active:scale-[0.98] transition-all flex items-center gap-2.5">
+                        <i data-lucide="facebook" class="w-4 h-4"></i>
+                        <span data-i18n="hero_cta_fb">Terhubung di Facebook</span>
+                    </a>
+                    <a href="#galeri" class="px-6 py-3.5 rounded-full border border-java-goldLight/40 dark:border-java-goldDark/40 bg-java-lightCard/80 dark:bg-java-darkCard/80 hover:border-java-goldLight dark:hover:border-java-goldDark font-semibold text-sm transition-all flex items-center gap-2">
+                        <i data-lucide="images" class="w-4 h-4 text-java-goldLight dark:text-java-goldDark"></i>
+                        <span data-i18n="hero_cta_gallery">Jelajahi Galeri</span>
+                    </a>
+                </div>
+
+                <!-- Statistik / Pilar Singkat -->
+                <div class="grid grid-cols-3 gap-4 pt-6 border-t border-java-goldLight/20 dark:border-java-goldDark/20 max-w-lg mx-auto lg:mx-0">
+                    <div>
+                        <p class="font-cinzel text-xl sm:text-2xl font-bold text-java-goldLight dark:text-java-goldDark" data-i18n="stat_title_1">Guru</p>
+                        <p class="text-xs text-java-soganMuted dark:text-java-creamMuted" data-i18n="stat_1">Pendidik & Pembina</p>
+                    </div>
+                    <div>
+                        <p class="font-cinzel text-xl sm:text-2xl font-bold text-java-goldLight dark:text-java-goldDark" data-i18n="stat_title_2">Entrepreneur</p>
+                        <p class="text-xs text-java-soganMuted dark:text-java-creamMuted" data-i18n="stat_2">Wirausaha & Mandiri</p>
+                    </div>
+                    <div>
+                        <p class="font-cinzel text-xl sm:text-2xl font-bold text-java-goldLight dark:text-java-goldDark" data-i18n="stat_title_3">Seni & Budaya</p>
+                        <p class="text-xs text-java-soganMuted dark:text-java-creamMuted" data-i18n="stat_3">Prestasi Alunan Nada</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolom Potret Utama Hero (Foto 5) -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative w-72 sm:w-80 md:w-96 animate-float">
+                    <!-- Bingkai Lengkung Emas Luar -->
+                    <div class="absolute -inset-3 javanese-arch border-2 border-dashed border-java-goldLight/45 dark:border-java-goldDark/45 pointer-events-none"></div>
+                    
+                    <!-- Kartu Foto Utama -->
+                    <div class="relative javanese-arch overflow-hidden border-4 border-java-lightCard dark:border-java-darkCard shadow-2xl bg-java-lightCard dark:bg-java-darkCard aspect-[3/4]">
+                        <img id="heroPortraitImg"
+                             src="611130353_25614618511524480_9216049757202568518_n.jpg"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x800/2C1E16/E5B84B?text=Zakiyah+Noor';"
+                             alt="Potret Zakiyah Noor"
+                             class="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105 cursor-pointer"
+                             onclick="openLightboxById('foto5')">
+                        
+                        <!-- Overlay Gradien Bawah -->
+                        <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-java-sogan/90 via-java-sogan/40 to-transparent p-6 text-white">
+                            <p class="font-cinzel text-lg font-bold tracking-wide text-amber-200">Zakiyah Noor</p>
+                            <p class="text-xs text-amber-50/90 mt-0.5" data-i18n="hero_img_caption">Entrepreneur & Guru • Pelestari Budaya</p>
+                        </div>
+                    </div>
+
+                    <!-- Lencana Floating Klasik -->
+                    <div class="absolute -bottom-4 -left-4 sm:-left-6 glass-panel bg-java-lightCard/95 dark:bg-java-darkCard/95 border border-java-goldLight/40 dark:border-java-goldDark/40 rounded-2xl px-4 py-3 shadow-xl flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-java-goldLight/15 dark:bg-java-goldDark/20 flex items-center justify-center text-java-goldLight dark:text-java-goldDark">
+                            <i data-lucide="sparkles" class="w-4 h-4"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-java-sogan dark:text-java-creamText" data-i18n="badge_title">Jawa Klasik & Modern</p>
+                            <p class="text-[11px] text-java-soganMuted dark:text-java-creamMuted" data-i18n="badge_sub">Memayu Hayuning Bawana</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN TENTANG & FILOSOFI -->
+    <section id="tentang" class="py-20 px-4 sm:px-6 lg:px-8 relative">
+        <div class="max-w-6xl mx-auto">
+            <div class="glass-panel bg-java-lightCard/80 dark:bg-java-darkCard/80 border border-java-goldLight/25 dark:border-java-goldDark/25 rounded-3xl p-6 sm:p-10 lg:p-12 shadow-xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- Foto Keluarga Bersama Ibunda (Foto 1) -->
+                    <div class="lg:col-span-5">
+                        <div class="relative group rounded-2xl overflow-hidden border-2 border-java-goldLight/30 dark:border-java-goldDark/30 shadow-lg aspect-[3/4]">
+                            <img src="514406884_24017899377863076_2569684573721335625_n.jpg"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/600x800/3E2723/F3ECE1?text=Kasih+Ibu+%26+Tradisi';"
+                                 alt="Zakiyah Noor bersama Ibunda tercinta"
+                                 class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 cursor-pointer"
+                                 onclick="openLightboxById('foto1')">
+                            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent p-4 text-white">
+                                <span class="text-[11px] uppercase tracking-widest text-amber-300 font-semibold block" data-i18n="about_photo_tag">Akar Budaya & Bakti</span>
+                                <p class="text-sm font-playfair" data-i18n="about_photo_desc">Kebersamaan penuh kasih bersama Ibunda dalam balutan kebaya dan kain batik.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Narasi Filosofi Jawa & Modern -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="flex items-center gap-3">
+                            <span class="h-[1px] w-10 bg-java-goldLight dark:bg-java-goldDark"></span>
+                            <span class="text-xs font-bold uppercase tracking-[0.2em] text-java-goldLight dark:text-java-goldDark" data-i18n="about_kicker">Profil & Filosofi Hidup</span>
+                        </div>
+
+                        <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-java-sogan dark:text-java-creamText leading-snug" data-i18n="about_heading">
+                            Dedikasi Seorang Guru, Kemandirian Entrepreneur, dan Keanggunan Budaya Jawa
+                        </h2>
+
+                        <p class="text-java-soganMuted dark:text-java-creamMuted leading-relaxed text-sm sm:text-base" data-i18n="about_p1">
+                            Bagi <strong>Zakiyah Noor</strong>, profesi sebagai guru dan langkahnya sebagai seorang entrepreneur merupakan dua sayap pengabdian yang saling menguatkan. Berbekal doa restu keluarga dan nilai luhur Jawa seperti <em>andhap asor</em> (rendah hati), kejujuran, serta ketekunan, beliau membimbing generasi muda dengan sepenuh hati sekaligus membangun kemandirian usaha secara profesional.
+                        </p>
+
+                        <p class="text-java-soganMuted dark:text-java-creamMuted leading-relaxed text-sm sm:text-base" data-i18n="about_p2">
+                            Baik saat mendampingi siswa di lingkungan sekolah SMK MUK, mengembangkan jejaring bisnis dan silaturahmi, maupun mengekspresikan jiwa seni melalui olah vokal, Zakiyah Noor senantiasa menghadirkan kehangatan, keteladanan, dan inspirasi bagi lingkungan sekitarnya.
+                        </p>
+
+                        <!-- Kutipan Filosofis Jawa -->
+                        <div class="p-5 rounded-2xl bg-java-lightBg/90 dark:bg-java-darkBg/90 border-l-4 border-java-goldLight dark:border-java-goldDark">
+                            <p class="font-playfair italic text-base sm:text-lg text-java-sogan dark:text-java-creamText">
+                                “Urip iku urup — Hidup itu hendaknya menyala, memberi cahaya kehangatan dan manfaat bagi sesama.”
+                            </p>
+                            <p class="text-xs text-java-goldLight dark:text-java-goldDark mt-2 font-semibold tracking-wider uppercase" data-i18n="about_quote_sub">Falsafah Klasik Jawa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN KIPRAH & PRESTASI -->
+    <section id="kiprah" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <!-- Header Section -->
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-java-goldLight dark:text-java-goldDark" data-i18n="work_kicker">Pilar Pengabdian & Keahlian</span>
+                <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-java-sogan dark:text-java-creamText" data-i18n="work_heading">Kiprah Guru, Entrepreneur & Seni</h2>
+                <p class="text-sm sm:text-base text-java-soganMuted dark:text-java-creamMuted" data-i18n="work_sub">
+                    Sinergi peran aktif dalam mendidik generasi bangsa, membangun kemandirian wirausaha, serta berprestasi di bidang seni vokal dan silaturahmi.
+                </p>
+            </div>
+
+            <!-- 3 Kartu Utama -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Kartu 1: Guru & Pendidik (FORTASI SMK MUK) -->
+                <article class="group glass-panel bg-java-lightCard/85 dark:bg-java-darkCard/85 border border-java-goldLight/25 dark:border-java-goldDark/25 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="518819573_24161172910202388_2922423445552554771_n.jpg"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x450/2C1E16/E5B84B?text=Guru+%26+FORTASI+SMK+MUK';"
+                             alt="Zakiyah Noor bersama Tim Guru FORTASI SMK MUK 2025/2026"
+                             class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 cursor-pointer"
+                             onclick="openLightboxById('foto2')">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-java-sogan/85 text-amber-200 text-xs font-semibold backdrop-blur-sm" data-i18n="card1_tag">
+                            Guru & Pendidik
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="font-playfair text-xl font-bold text-java-sogan dark:text-java-creamText mb-2" data-i18n="card1_title">
+                                Dedikasi Pendidik & FORTASI SMK MUK
+                            </h3>
+                            <p class="text-sm text-java-soganMuted dark:text-java-creamMuted leading-relaxed" data-i18n="card1_desc">
+                                Sebagai guru yang berdedikasi, Zakiyah Noor berperan aktif bersama rekan pendidik menyukseskan Forum Ta'aruf & Orientasi (FORTASI) 2025/2026 untuk membina karakter dan potensi siswa baru.
+                            </p>
+                        </div>
+                        <button onclick="openLightboxById('foto2')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-java-goldLight dark:text-java-goldDark hover:underline cursor-pointer">
+                            <span data-i18n="view_photo">Lihat Momen</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Kartu 2: Entrepreneur & Jejaring -->
+                <article class="group glass-panel bg-java-lightCard/85 dark:bg-java-darkCard/85 border border-java-goldLight/25 dark:border-java-goldDark/25 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="608900312_25614617668191231_6589202594995870758_n.jpg"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x450/2C1E16/E5B84B?text=Entrepreneur+%26+Jejaring';"
+                             alt="Zakiyah Noor dalam kegiatan jejaring dan silaturahmi"
+                             class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 cursor-pointer"
+                             onclick="openLightboxById('foto4')">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-emerald-900/85 text-emerald-100 text-xs font-semibold backdrop-blur-sm flex items-center gap-1">
+                            <i data-lucide="briefcase" class="w-3 h-3"></i>
+                            <span data-i18n="card2_tag">Entrepreneur</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="font-playfair text-xl font-bold text-java-sogan dark:text-java-creamText mb-2" data-i18n="card2_title">
+                                Jiwa Wirausaha, Jejaring & Budaya Berkain
+                            </h3>
+                            <p class="text-sm text-java-soganMuted dark:text-java-creamMuted leading-relaxed" data-i18n="card2_desc">
+                                Mengembangkan semangat kewirausahaan yang mandiri, adaptif, dan amanah, serta memperluas relasi positif dengan tetap menjunjung identitas anggun busana batik nusantara.
+                            </p>
+                        </div>
+                        <button onclick="openLightboxById('foto4')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-java-goldLight dark:text-java-goldDark hover:underline cursor-pointer">
+                            <span data-i18n="view_photo">Lihat Momen</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Kartu 3: Prestasi Seni Vokal (Lomba Menyanyi Tunggal) -->
+                <article class="group glass-panel bg-java-lightCard/85 dark:bg-java-darkCard/85 border border-java-goldLight/25 dark:border-java-goldDark/25 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden">
+                        <img src="600324375_25510954235224242_8984159259700675014_n.jpg"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x450/2C1E16/E5B84B?text=Prestasi+Alunan+Nada';"
+                             alt="Zakiyah Noor menerima Piala Lomba Menyanyi Tunggal Alunan Nada"
+                             class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500 cursor-pointer"
+                             onclick="openLightboxById('foto3')">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-700/90 text-white text-xs font-semibold backdrop-blur-sm flex items-center gap-1">
+                            <i data-lucide="trophy" class="w-3 h-3"></i>
+                            <span data-i18n="card3_tag">Seni & Prestasi</span>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="font-playfair text-xl font-bold text-java-sogan dark:text-java-creamText mb-2" data-i18n="card3_title">
+                                Penghargaan Lomba Menyanyi Tunggal “Alunan Nada”
+                            </h3>
+                            <p class="text-sm text-java-soganMuted dark:text-java-creamMuted leading-relaxed" data-i18n="card3_desc">
+                                Meraih trofi kejuaraan pada ajang Lomba Menyanyi Tunggal Alunan Nada, memadukan penghayatan rasa, olah vokal matang, serta keanggunan busana etnik nusantara.
+                            </p>
+                        </div>
+                        <button onclick="openLightboxById('foto3')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-java-goldLight dark:text-java-goldDark hover:underline cursor-pointer">
+                            <span data-i18n="view_photo">Lihat Momen</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI MOMEN INTERAKTIF (7 FOTO + FILTER + UPLOAD LOKAL) -->
+    <section id="galeri" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div class="space-y-2">
+                    <span class="text-xs font-bold uppercase tracking-[0.25em] text-java-goldLight dark:text-java-goldDark" data-i18n="gal_kicker">Dokumentasi & Kenangan</span>
+                    <h2 class="font-playfair text-3xl sm:text-4xl font-bold text-java-sogan dark:text-java-creamText" data-i18n="gal_heading">Galeri Momen Zakiyah Noor</h2>
+                </div>
+
+                <!-- Tombol Tambah / Sesuaikan Foto Lokal -->
+                <div>
+                    <label for="localPhotoInput" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-semibold border border-java-goldLight/40 dark:border-java-goldDark/40 bg-java-lightCard dark:bg-java-darkCard hover:bg-java-goldLight hover:text-white dark:hover:bg-java-goldDark dark:hover:text-java-darkBg transition-all cursor-pointer shadow-sm">
+                        <i data-lucide="image-plus" class="w-4 h-4"></i>
+                        <span data-i18n="gal_upload_btn">Tambah / Sesuaikan Foto</span>
+                    </label>
+                    <input type="file" id="localPhotoInput" accept="image/*" class="hidden" onchange="handleLocalPhotoUpload(event)">
+                </div>
+            </div>
+
+            <!-- Filter Kategori Galeri -->
+            <div class="flex flex-wrap gap-2 sm:gap-3 mb-8" id="galleryFilters">
+                <button onclick="filterGallery('all')" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-java-goldLight text-white dark:bg-java-goldDark dark:text-java-darkBg transition-all cursor-pointer" data-i18n="filter_all">
+                    Semua Momen (7)
+                </button>
+                <button onclick="filterGallery('keluarga')" data-filter="keluarga" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-java-goldLight/30 dark:border-java-goldDark/30 bg-java-lightCard/70 dark:bg-java-darkCard/70 hover:border-java-goldLight dark:hover:border-java-goldDark transition-all cursor-pointer" data-i18n="filter_family">
+                    Keluarga & Potret
+                </button>
+                <button onclick="filterGallery('pendidikan')" data-filter="pendidikan" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-java-goldLight/30 dark:border-java-goldDark/30 bg-java-lightCard/70 dark:bg-java-darkCard/70 hover:border-java-goldLight dark:hover:border-java-goldDark transition-all cursor-pointer" data-i18n="filter_edu">
+                    Pendidikan
+                </button>
+                <button onclick="filterGallery('prestasi')" data-filter="prestasi" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-java-goldLight/30 dark:border-java-goldDark/30 bg-java-lightCard/70 dark:bg-java-darkCard/70 hover:border-java-goldLight dark:hover:border-java-goldDark transition-all cursor-pointer" data-i18n="filter_art">
+                    Prestasi & Seni
+                </button>
+                <button onclick="filterGallery('kebersamaan')" data-filter="kebersamaan" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-java-goldLight/30 dark:border-java-goldDark/30 bg-java-lightCard/70 dark:bg-java-darkCard/70 hover:border-java-goldLight dark:hover:border-java-goldDark transition-all cursor-pointer" data-i18n="filter_social">
+                    Kebersamaan
+                </button>
+            </div>
+
+            <!-- Grid Galeri -->
+            <div id="galleryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item galeri di-render oleh JavaScript agar sinkron dengan fitur bahasa & lightbox -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER & TAUTAN TERHUBUNG -->
+    <footer id="kontak" class="pt-16 pb-12 px-4 sm:px-6 lg:px-8 border-t border-java-goldLight/20 dark:border-java-goldDark/20 bg-java-lightCard/60 dark:bg-java-darkCard/60">
+        <div class="max-w-6xl mx-auto">
+            <div class="glass-panel bg-gradient-to-br from-java-sogan to-[#1B120D] dark:from-[#261F1B] dark:to-[#120E0C] text-java-creamText rounded-3xl p-8 sm:p-12 shadow-2xl border border-java-goldDark/30 relative overflow-hidden">
+                
+                <!-- Ornamen Sudut Emas -->
+                <div class="absolute top-0 right-0 w-40 h-40 bg-java-goldDark/10 rounded-full blur-2xl pointer-events-none"></div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                    <div class="lg:col-span-8 space-y-4">
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-java-goldDark/20 text-java-goldDark text-xs font-semibold tracking-widest uppercase" data-i18n="footer_badge">
+                            Jalin Silaturahmi & Kolaborasi
+                        </span>
+                        <h2 class="font-playfair text-2xl sm:text-4xl font-bold text-white leading-snug" data-i18n="footer_heading">
+                            Mari Terhubung & Berbagi Inspirasi Bersama Zakiyah Noor
+                        </h2>
+                        <p class="text-sm sm:text-base text-java-creamMuted max-w-2xl leading-relaxed" data-i18n="footer_desc">
+                            Kunjungi halaman Facebook resmi Zakiyah Noor untuk terhubung dalam silaturahmi, kolaborasi wirausaha, dunia pendidikan, serta cerita keseharian yang hangat.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-end">
+                        <a href="https://web.facebook.com/bunda.adinda.946?locale=id_ID" target="_blank" rel="noopener noreferrer" class="px-6 py-4 rounded-2xl bg-java-goldDark text-java-darkBg font-bold text-sm text-center shadow-lg hover:bg-amber-300 transition-all flex items-center justify-center gap-2.5">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                            <span data-i18n="footer_fb_btn">Buka Profil Facebook</span>
+                        </a>
+                        <button onclick="copyProfileLink()" class="px-6 py-3.5 rounded-2xl border border-java-goldDark/40 text-java-creamText hover:bg-white/10 text-xs font-semibold transition-all flex items-center justify-center gap-2 cursor-pointer">
+                            <i data-lucide="copy" class="w-4 h-4 text-java-goldDark"></i>
+                            <span id="copyBtnText" data-i18n="footer_copy_btn">Salin Tautan Profil</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Baris Bawah Footer -->
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-java-soganMuted dark:text-java-creamMuted">
+                <p class="font-playfair italic text-sm text-java-sogan dark:text-java-creamText">
+                    “Ajining Dhiri Soko Lathi, Ajining Rogo Soko Busono”
+                </p>
+                <div class="flex items-center gap-4">
+                    <span>© 2026 Zakiyah Noor. <span data-i18n="footer_rights">Hak Cipta Dilindungi.</span></span>
+                    <a href="#beranda" class="p-2.5 rounded-full border border-java-goldLight/30 dark:border-java-goldDark/30 hover:bg-java-goldLight hover:text-white dark:hover:bg-java-goldDark dark:hover:text-java-darkBg transition-all" aria-label="Kembali ke atas">
+                        <i data-lucide="arrow-up" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL UNTUK MEMPERBESAR FOTO -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-6" onclick="closeLightbox(event)">
+        <div class="relative max-w-4xl w-full bg-java-lightCard dark:bg-java-darkCard border border-java-goldLight/40 dark:border-java-goldDark/40 rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row" onclick="event.stopPropagation()">
+            
+            <!-- Tombol Tutup -->
+            <button onclick="closeLightbox()" class="absolute top-3 right-3 z-20 w-10 h-10 rounded-full bg-black/60 text-white hover:bg-java-goldLight dark:hover:bg-java-goldDark dark:hover:text-java-darkBg flex items-center justify-center transition-colors cursor-pointer" aria-label="Tutup">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Area Gambar -->
+            <div class="md:w-7/12 bg-black flex items-center justify-center max-h-[65vh] md:max-h-[80vh] overflow-hidden relative">
+                <img id="lightboxImg" src="" alt="Preview Foto" class="w-full h-full object-contain">
+                
+                <!-- Navigasi Prev / Next -->
+                <button onclick="navigateLightbox(-1)" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/60 text-white hover:bg-java-goldLight flex items-center justify-center transition-colors cursor-pointer" aria-label="Sebelumnya">
+                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button onclick="navigateLightbox(1)" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-black/60 text-white hover:bg-java-goldLight flex items-center justify-center transition-colors cursor-pointer" aria-label="Berikutnya">
+                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Area Detail Cerita Foto -->
+            <div class="md:w-5/12 p-6 sm:p-8 flex flex-col justify-between space-y-6">
+                <div class="space-y-3">
+                    <span id="lightboxCategory" class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-java-goldLight/15 text-java-goldLight dark:bg-java-goldDark/20 dark:text-java-goldDark">
+                        Kategori
+                    </span>
+                    <h3 id="lightboxTitle" class="font-playfair text-2xl font-bold text-java-sogan dark:text-java-creamText">
+                        Judul Foto
+                    </h3>
+                    <p id="lightboxDesc" class="text-sm text-java-soganMuted dark:text-java-creamMuted leading-relaxed">
+                        Deskripsi momen foto.
+                    </p>
+                </div>
+
+                <div class="pt-4 border-t border-java-goldLight/20 dark:border-java-goldDark/20 flex items-center justify-between text-xs text-java-soganMuted dark:text-java-creamMuted">
+                    <span>Zakiyah Noor Archive</span>
+                    <span id="lightboxCounter">1 / 7</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFIKASI (PENGGANTI ALERT) -->
+    <div id="toastNotification" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="glass-panel bg-java-sogan text-amber-100 dark:bg-java-goldDark dark:text-java-darkBg px-5 py-3 rounded-2xl shadow-xl border border-java-goldDark/40 flex items-center gap-3 text-sm font-medium">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+            <span id="toastMessage">Tautan berhasil disalin!</span>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // DATA 7 FOTO & TERJEMAHAN BILINGUAL (ID/EN)
+        // ==========================================
+        let currentLang = 'id';
+        let currentFilter = 'all';
+        let currentLightboxIndex = 0;
+
+        const photosData = [
+            {
+                id: 'foto5',
+                src: '611130353_25614618511524480_9216049757202568518_n.jpg',
+                category: 'keluarga',
+                catLabel: { id: 'Potret Utama', en: 'Main Portrait' },
+                title: { id: 'Keanggunan Zakiyah Noor dalam Sentuhan Batik', en: 'Zakiyah Noor’s Grace in a Touch of Batik' },
+                desc: {
+                    id: 'Potret close-up Zakiyah Noor yang memancarkan keteduhan seorang pendidik dan entrepreneur, dipadukan dengan detail lengan batik bernuansa hijau klasik.',
+                    en: 'A serene close-up portrait of Zakiyah Noor reflecting the warmth of an educator and entrepreneur, accented with classic green batik sleeve details.'
+                }
+            },
+            {
+                id: 'foto1',
+                src: '514406884_24017899377863076_2569684573721335625_n.jpg',
+                category: 'keluarga',
+                catLabel: { id: 'Keluarga', en: 'Family' },
+                title: { id: 'Kasih Hangat Bersama Ibunda Tercinta', en: 'Warm Affection with Beloved Mother' },
+                desc: {
+                    id: 'Momen penuh bakti dan kebahagiaan mendampingi Ibunda dalam balutan kebaya brokat lembut serta kain batik tradisional.',
+                    en: 'A heartfelt moment of devotion alongside her beloved Mother dressed in classic lace kebaya and traditional batik.'
+                }
+            },
+            {
+                id: 'foto2',
+                src: '518819573_24161172910202388_2922423445552554771_n.jpg',
+                category: 'pendidikan',
+                catLabel: { id: 'Guru & Pendidikan', en: 'Teacher & Education' },
+                title: { id: 'Pengabdian Guru — FORTASI SMK MUK 2025/2026', en: 'Educator Dedication — FORTASI SMK MUK 2025/2026' },
+                desc: {
+                    id: 'Kebersamaan dan kekompakan Zakiyah Noor bersama jajaran guru dan panitia Forum Ta’aruf & Orientasi (FORTASI) SMK MUK Tahun Ajaran 2025/2026.',
+                    en: 'Togetherness and teamwork of Zakiyah Noor alongside fellow teachers during the FORTASI Student Orientation 2025/2026.'
+                }
+            },
+            {
+                id: 'foto3',
+                src: '600324375_25510954235224242_8984159259700675014_n.jpg',
+                category: 'prestasi',
+                catLabel: { id: 'Prestasi & Seni', en: 'Achievement & Arts' },
+                title: { id: 'Trofi Lomba Menyanyi Tunggal “Alunan Nada”', en: '“Alunan Nada” Solo Singing Trophy' },
+                desc: {
+                    id: 'Momen membanggakan saat Zakiyah Noor menerima piala dan piagam penghargaan pada ajang Lomba Menyanyi Tunggal Alunan Nada dengan busana tenun elegan.',
+                    en: 'A proud moment as Zakiyah Noor receives the trophy and certificate at the Alunan Nada Solo Singing Competition in elegant woven attire.'
+                }
+            },
+            {
+                id: 'foto4',
+                src: '608900312_25614617668191231_6589202594995870758_n.jpg',
+                category: 'kebersamaan',
+                catLabel: { id: 'Entrepreneur & Jejaring', en: 'Entrepreneur & Network' },
+                title: { id: 'Silaturahmi & Jejaring Bernuansa Batik Hijau', en: 'Networking & Gathering in Emerald Batik' },
+                desc: {
+                    id: 'Senyum hangat penuh keakraban saat menghadiri acara kebersamaan dan silaturahmi dengan balutan busana batik bermotif kawung modern.',
+                    en: 'Warm smiles of camaraderie during a community and networking gathering dressed in modern kawung-patterned batik.'
+                }
+            },
+            {
+                id: 'foto6',
+                src: '611003677_25614615981524733_4566057916691646612_n.jpg',
+                category: 'kebersamaan',
+                catLabel: { id: 'Kebersamaan', en: 'Togetherness' },
+                title: { id: 'Kehangatan Bersama Sahabat & Rekan Sejawat', en: 'Warmth with Friends & Colleagues' },
+                desc: {
+                    id: 'Potret keceriaan dan solidaritas Zakiyah Noor bersama para sahabat serta rekan pendidik dalam suasana penuh keakraban.',
+                    en: 'A joyful snapshot of solidarity and friendship between Zakiyah Noor and dear colleagues in a warm atmosphere.'
+                }
+            },
+            {
+                id: 'foto7',
+                src: '762696486_27897639123222396_742935438043847617_n.jpg',
+                category: 'keluarga',
+                catLabel: { id: 'Kunjungan Budaya', en: 'Cultural Visit' },
+                title: { id: 'Pesona Hijab Krem & Jelajah Budaya', en: 'Cream Hijab Charm & Cultural Journey' },
+                desc: {
+                    id: 'Potret anggun Zakiyah Noor berhijab krem gading saat menikmati kunjungan edukasi dan wisata budaya.',
+                    en: 'A graceful portrait of Zakiyah Noor in an ivory-cream hijab during an educational and cultural visit.'
+                }
+            }
+        ];
+
+        const translations = {
+            id: {
+                nav_subtitle: 'Entrepreneur & Guru',
+                nav_home: 'Beranda',
+                nav_about: 'Profil & Filosofi',
+                nav_achievements: 'Kiprah & Keahlian',
+                nav_gallery: 'Galeri Momen',
+                nav_contact: 'Silaturahmi',
+                hero_greeting: 'Sugeng Rawuh • Entrepreneur & Guru',
+                hero_title_prefix: 'Menjaga',
+                hero_title_highlight: 'Adiluhung Tradisi',
+                hero_title_suffix: 'Menginspirasi Masa Kini.',
+                hero_desc: 'Selamat datang di ruang digital pribadi <strong>Zakiyah Noor</strong> — seorang <strong>Entrepreneur & Guru</strong> yang memadukan pengabdian di dunia pendidikan, jiwa kewirausahaan yang mandiri, olah vokal berprestasi, serta keluhuran budaya Jawa dalam semangat modernitas.',
+                hero_cta_fb: 'Terhubung di Facebook',
+                hero_cta_gallery: 'Jelajahi Galeri',
+                stat_title_1: 'Guru',
+                stat_1: 'Pendidik & Pembina',
+                stat_title_2: 'Entrepreneur',
+                stat_2: 'Wirausaha & Mandiri',
+                stat_title_3: 'Seni & Budaya',
+                stat_3: 'Prestasi Alunan Nada',
+                hero_img_caption: 'Entrepreneur & Guru • Pelestari Budaya',
+                badge_title: 'Jawa Klasik & Modern',
+                badge_sub: 'Memayu Hayuning Bawana',
+                about_photo_tag: 'Akar Budaya & Bakti',
+                about_photo_desc: 'Kebersamaan penuh kasih bersama Ibunda dalam balutan kebaya dan kain batik.',
+                about_kicker: 'Profil & Filosofi Hidup',
+                about_heading: 'Dedikasi Seorang Guru, Kemandirian Entrepreneur, dan Keanggunan Budaya Jawa',
+                about_p1: 'Bagi <strong>Zakiyah Noor</strong>, profesi sebagai guru dan langkahnya sebagai seorang entrepreneur merupakan dua sayap pengabdian yang saling menguatkan. Berbekal doa restu keluarga dan nilai luhur Jawa seperti <em>andhap asor</em> (rendah hati), kejujuran, serta ketekunan, beliau membimbing generasi muda dengan sepenuh hati sekaligus membangun kemandirian usaha secara profesional.',
+                about_p2: 'Baik saat mendampingi siswa di lingkungan sekolah SMK MUK, mengembangkan jejaring bisnis dan silaturahmi, maupun mengekspresikan jiwa seni melalui olah vokal, Zakiyah Noor senantiasa menghadirkan kehangatan, keteladanan, dan inspirasi bagi lingkungan sekitarnya.',
+                about_quote_sub: 'Falsafah Klasik Jawa',
+                work_kicker: 'Pilar Pengabdian & Keahlian',
+                work_heading: 'Kiprah Guru, Entrepreneur & Seni',
+                work_sub: 'Sinergi peran aktif dalam mendidik generasi bangsa, membangun kemandirian wirausaha, serta berprestasi di bidang seni vokal dan silaturahmi.',
+                card1_tag: 'Guru & Pendidik',
+                card1_title: 'Dedikasi Pendidik & FORTASI SMK MUK',
+                card1_desc: 'Sebagai guru yang berdedikasi, Zakiyah Noor berperan aktif bersama rekan pendidik menyukseskan Forum Ta\'aruf & Orientasi (FORTASI) 2025/2026 untuk membina karakter dan potensi siswa baru.',
+                card2_tag: 'Entrepreneur',
+                card2_title: 'Jiwa Wirausaha, Jejaring & Budaya Berkain',
+                card2_desc: 'Mengembangkan semangat kewirausahaan yang mandiri, adaptif, dan amanah, serta memperluas relasi positif dengan tetap menjunjung identitas anggun busana batik nusantara.',
+                card3_tag: 'Seni & Prestasi',
+                card3_title: 'Penghargaan Lomba Menyanyi Tunggal “Alunan Nada”',
+                card3_desc: 'Meraih trofi kejuaraan pada ajang Lomba Menyanyi Tunggal Alunan Nada, memadukan penghayatan rasa, olah vokal matang, serta keanggunan busana etnik nusantara.',
+                view_photo: 'Lihat Momen',
+                gal_kicker: 'Dokumentasi & Kenangan',
+                gal_heading: 'Galeri Momen Zakiyah Noor',
+                gal_upload_btn: 'Tambah / Sesuaikan Foto',
+                filter_all: 'Semua Momen',
+                filter_family: 'Keluarga & Potret',
+                filter_edu: 'Guru & Pendidikan',
+                filter_art: 'Prestasi & Seni',
+                filter_social: 'Kebersamaan & Jejaring',
+                footer_badge: 'Jalin Silaturahmi & Kolaborasi',
+                footer_heading: 'Mari Terhubung & Berbagi Inspirasi Bersama Zakiyah Noor',
+                footer_desc: 'Kunjungi halaman Facebook resmi Zakiyah Noor untuk terhubung dalam silaturahmi, kolaborasi wirausaha, dunia pendidikan, serta cerita keseharian yang hangat.',
+                footer_fb_btn: 'Buka Profil Facebook',
+                footer_copy_btn: 'Salin Tautan Profil',
+                footer_rights: 'Hak Cipta Dilindungi.'
+            },
+            en: {
+                nav_subtitle: 'Entrepreneur & Educator',
+                nav_home: 'Home',
+                nav_about: 'Profile & Philosophy',
+                nav_achievements: 'Works & Pillars',
+                nav_gallery: 'Moments Gallery',
+                nav_contact: 'Connect',
+                hero_greeting: 'Sugeng Rawuh • Entrepreneur & Educator',
+                hero_title_prefix: 'Preserving',
+                hero_title_highlight: 'Noble Javanese Heritage',
+                hero_title_suffix: 'Inspiring Today.',
+                hero_desc: 'Welcome to the personal digital sanctuary of <strong>Zakiyah Noor</strong> — an <strong>Entrepreneur & Educator</strong> harmonizing dedication in teaching, independent business spirit, vocal artistry, and Javanese cultural grace.',
+                hero_cta_fb: 'Connect on Facebook',
+                hero_cta_gallery: 'Explore Gallery',
+                stat_title_1: 'Educator',
+                stat_1: 'Teacher & Mentor',
+                stat_title_2: 'Entrepreneur',
+                stat_2: 'Independent Business',
+                stat_title_3: 'Arts & Culture',
+                stat_3: 'Vocal Competition Winner',
+                hero_img_caption: 'Entrepreneur & Educator • Cultural Enthusiast',
+                badge_title: 'Classic Java & Modern',
+                badge_sub: 'Memayu Hayuning Bawana',
+                about_photo_tag: 'Cultural Roots & Devotion',
+                about_photo_desc: 'Cherished togetherness with beloved Mother dressed in classic kebaya and batik.',
+                about_kicker: 'Profile & Life Philosophy',
+                about_heading: 'Dedication of a Teacher, Spirit of an Entrepreneur, and Grace of Javanese Culture',
+                about_p1: 'For <strong>Zakiyah Noor</strong>, her calling as a teacher and her journey as an entrepreneur are two complementary pillars of service. Grounded in family blessings and noble Javanese values of humility (<em>andhap asor</em>), integrity, and perseverance, she mentors young minds wholeheartedly while building sustainable business ventures.',
+                about_p2: 'Whether guiding students at SMK MUK, fostering business networks and community bonds, or expressing her artistry through vocal performance, Zakiyah Noor brings warmth, leadership, and inspiration to everyone around her.',
+                about_quote_sub: 'Classical Javanese Philosophy',
+                work_kicker: 'Pillars of Service & Expertise',
+                work_heading: 'Teacher, Entrepreneur & Arts Highlights',
+                work_sub: 'A synergy of active roles in educating the next generation, fostering entrepreneurship, and excelling in vocal arts and fellowship.',
+                card1_tag: 'Teacher & Educator',
+                card1_title: 'Educator Dedication & FORTASI SMK MUK',
+                card1_desc: 'As a dedicated teacher, Zakiyah Noor actively collaborates with fellow educators to lead the Student Orientation Forum (FORTASI) 2025/2026 in shaping student character.',
+                card2_tag: 'Entrepreneur',
+                card2_title: 'Entrepreneurial Spirit, Networking & Batik',
+                card2_desc: 'Cultivating an independent, adaptable, and trustworthy business mindset while expanding positive networks and celebrating Indonesian batik heritage.',
+                card3_tag: 'Arts & Honors',
+                card3_title: '“Alunan Nada” Solo Singing Competition Award',
+                card3_desc: 'Honored with a championship trophy at the Alunan Nada Solo Singing Competition, blending expressive vocal mastery with graceful traditional Indonesian attire.',
+                view_photo: 'View Moment',
+                gal_kicker: 'Archives & Memories',
+                gal_heading: 'Zakiyah Noor Moments Gallery',
+                gal_upload_btn: 'Add / Customize Photo',
+                filter_all: 'All Moments',
+                filter_family: 'Family & Portraits',
+                filter_edu: 'Teacher & Education',
+                filter_art: 'Arts & Honors',
+                filter_social: 'Network & Togetherness',
+                footer_badge: 'Connect & Collaborate',
+                footer_heading: 'Let’s Connect & Share Inspiration with Zakiyah Noor',
+                footer_desc: 'Visit Zakiyah Noor’s official Facebook page to connect for fellowship, entrepreneurial collaboration, education insights, and heartwarming daily stories.',
+                footer_fb_btn: 'Open Facebook Profile',
+                footer_copy_btn: 'Copy Profile Link',
+                footer_rights: 'All Rights Reserved.'
+            }
+        };
+
+        // ==========================================
+        // RENDER GALERI DINAMIS
+        // ==========================================
+        function renderGallery() {
+            const grid = document.getElementById('galleryGrid');
+            if (!grid) return;
+
+            const filtered = currentFilter === 'all'
+                ? photosData
+                : photosData.filter(item => item.category === currentFilter);
+
+            grid.innerHTML = filtered.map((photo) => {
+                const globalIndex = photosData.findIndex(p => p.id === photo.id);
+                return `
+                    <div onclick="openLightbox(${globalIndex})" class="group relative rounded-3xl overflow-hidden border border-java-goldLight/25 dark:border-java-goldDark/25 bg-java-lightCard dark:bg-java-darkCard shadow-md hover:shadow-2xl transition-all duration-300 cursor-pointer aspect-[4/5]">
+                        <img src="${photo.src}"
+                             onerror="this.onerror=null; this.src='https://placehold.co/600x750/2C1E16/E5B84B?text=Zakiyah+Noor';"
+                             alt="${photo.title[currentLang]}"
+                             class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700">
+                        
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+
+                        <div class="absolute top-4 left-4">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-semibold bg-black/55 text-amber-200 backdrop-blur-md border border-amber-300/30">
+                                ${photo.catLabel[currentLang]}
+                            </span>
+                        </div>
+
+                        <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/20 backdrop-blur-md text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                            <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                        </div>
+
+                        <div class="absolute inset-x-0 bottom-0 p-5 text-white transform translate-y-1 group-hover:translate-y-0 transition-transform">
+                            <h3 class="font-playfair text-lg font-bold leading-snug mb-1">${photo.title[currentLang]}</h3>
+                            <p class="text-xs text-gray-200 line-clamp-2">${photo.desc[currentLang]}</p>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            // Update jumlah total pada tombol filter 'Semua'
+            const allBtn = document.querySelector('[data-filter="all"]');
+            if (allBtn) {
+                allBtn.textContent = `${translations[currentLang].filter_all} (${photosData.length})`;
+            }
+
+            lucide.createIcons();
+        }
+
+        function filterGallery(category) {
+            currentFilter = category;
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                const isTarget = btn.getAttribute('data-filter') === category;
+                if (isTarget) {
+                    btn.className = 'filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-java-goldLight text-white dark:bg-java-goldDark dark:text-java-darkBg transition-all cursor-pointer';
+                } else {
+                    btn.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-java-goldLight/30 dark:border-java-goldDark/30 bg-java-lightCard/70 dark:bg-java-darkCard/70 hover:border-java-goldLight dark:hover:border-java-goldDark transition-all cursor-pointer';
+                }
+            });
+            renderGallery();
+        }
+
+        // ==========================================
+        // UNGGAH / TAMBAH FOTO LOKAL
+        // ==========================================
+        function handleLocalPhotoUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const newPhoto = {
+                    id: 'custom_' + Date.now(),
+                    src: e.target.result,
+                    category: 'keluarga',
+                    catLabel: { id: 'Koleksi Pribadi', en: 'Personal Collection' },
+                    title: {
+                        id: file.name.replace(/\.[^/.]+$/, "") || 'Momen Spesial Zakiyah Noor',
+                        en: file.name.replace(/\.[^/.]+$/, "") || 'Zakiyah Noor Special Moment'
+                    },
+                    desc: {
+                        id: 'Foto tambahan yang diunggah ke galeri portofolio Zakiyah Noor.',
+                        en: 'Additional photo uploaded to Zakiyah Noor’s portfolio gallery.'
+                    }
+                };
+                photosData.unshift(newPhoto);
+                filterGallery('all');
+                showToast(currentLang === 'id' ? 'Foto berhasil ditambahkan ke galeri!' : 'Photo added to gallery!');
+            };
+            reader.readAsDataURL(file);
+        }
+
+        // ==========================================
+        // PENGALIH BAHASA (BILINGUAL ID / EN)
+        // ==========================================
+        function toggleLanguage() {
+            currentLang = currentLang === 'id' ? 'en' : 'id';
+            document.documentElement.lang = currentLang;
+            document.getElementById('langLabel').textContent = currentLang.toUpperCase();
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    el.innerHTML = translations[currentLang][key];
+                }
+            });
+
+            renderGallery();
+            if (!document.getElementById('lightboxModal').classList.contains('hidden')) {
+                updateLightboxContent();
+            }
+        }
+
+        // ==========================================
+        // PENGALIH MODE GELAP & TERANG
+        // ==========================================
+        function toggleTheme() {
+            const htmlEl = document.documentElement;
+            htmlEl.classList.toggle('dark');
+            const isDark = htmlEl.classList.contains('dark');
+            try {
+                localStorage.setItem('bunda_adinda_theme', isDark ? 'dark' : 'light');
+            } catch (e) {}
+        }
+
+        // Inisialisasi Tema Awal
+        (function initTheme() {
+            try {
+                const saved = localStorage.getItem('bunda_adinda_theme');
+                if (saved === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+
+        // ==========================================
+        // LIGHTBOX MODAL FUNCTIONS
+        // ==========================================
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            updateLightboxContent();
+            document.getElementById('lightboxModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function openLightboxById(id) {
+            const idx = photosData.findIndex(p => p.id === id);
+            if (idx !== -1) {
+                openLightbox(idx);
+            }
+        }
+
+        function updateLightboxContent() {
+            const photo = photosData[currentLightboxIndex];
+            if (!photo) return;
+
+            document.getElementById('lightboxImg').src = photo.src;
+            document.getElementById('lightboxCategory').textContent = photo.catLabel[currentLang];
+            document.getElementById('lightboxTitle').textContent = photo.title[currentLang];
+            document.getElementById('lightboxDesc').textContent = photo.desc[currentLang];
+            document.getElementById('lightboxCounter').textContent = `${currentLightboxIndex + 1} / ${photosData.length}`;
+        }
+
+        function navigateLightbox(step) {
+            currentLightboxIndex = (currentLightboxIndex + step + photosData.length) % photosData.length;
+            updateLightboxContent();
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Navigasi Keyboard untuk Lightbox
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('lightboxModal');
+            if (modal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        });
+
+        // ==========================================
+        // UTILITAS MENU MOBILE, COPY & TOAST
+        // ==========================================
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        function copyProfileLink() {
+            const url = 'https://web.facebook.com/bunda.adinda.946?locale=id_ID';
+            const tempInput = document.createElement('input');
+            tempInput.value = url;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showToast(currentLang === 'id' ? 'Tautan Facebook Zakiyah Noor disalin!' : 'Zakiyah Noor’s Facebook link copied!');
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastMessage').textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 3000);
+        }
+
+        // Inisialisasi Halaman
+        window.addEventListener('DOMContentLoaded', () => {
+            renderGallery();
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
